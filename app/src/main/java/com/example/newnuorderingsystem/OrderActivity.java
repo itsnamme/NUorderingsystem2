@@ -1,3 +1,4 @@
+
 package com.example.newnuorderingsystem;
 
 import android.os.Bundle;
@@ -16,7 +17,7 @@ public class OrderActivity extends AppCompatActivity {
 
     LinearLayout orderItems;
     TextView totalPrice;
-    Button shareOrder;
+    Button shareOrder, backToMenu;
 
     ArrayList<String> drinks;
     int total;
@@ -31,6 +32,7 @@ public class OrderActivity extends AppCompatActivity {
         orderItems = findViewById(R.id.orderItems);
         totalPrice = findViewById(R.id.totalPrice);
         shareOrder = findViewById(R.id.shareOrder);
+        backToMenu = findViewById(R.id.backToMenu);
 
         drinks = getIntent().getStringArrayListExtra("selectedDrinks");
         total = getIntent().getIntExtra("totalPrice", 0);
@@ -44,6 +46,10 @@ public class OrderActivity extends AppCompatActivity {
         totalPrice.setText("Total: ₱" + total);
 
         shareOrder.setOnClickListener(v -> shareOrderDetails());
+
+        backToMenu.setOnClickListener(v -> {
+            finish();
+        });
     }
 
     private void addOrderItem(String drinkInfo) {

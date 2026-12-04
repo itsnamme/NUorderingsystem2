@@ -17,7 +17,6 @@
         android:textSize="24sp"
         android:textStyle="bold" />
 
-    <!-- Customer -->
     <TextView
         android:id="@+id/customer"
         android:layout_width="367dp"
@@ -39,21 +38,17 @@
         android:textSize="22sp"
         android:textStyle="bold" />
 
-    <!-- Selected Drinks -->
-
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
         android:fillViewport="true">
 
-
         <LinearLayout
             android:id="@+id/orderItems"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical">
-
         </LinearLayout>
 
     </ScrollView>
@@ -75,9 +70,21 @@
         android:layout_height="60dp"
         android:layout_marginStart="25dp"
         android:layout_marginEnd="25dp"
-        android:layout_marginBottom="20dp"
+        android:layout_marginBottom="10dp"
         android:backgroundTint="#5364BD"
         android:text="SHARE ORDER"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/backToMenu"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="#E09426"
+        android:text="BACK TO MENU"
+        android:textColor="#FFFFFF"
         android:textStyle="bold" />
 
 </LinearLayout>
