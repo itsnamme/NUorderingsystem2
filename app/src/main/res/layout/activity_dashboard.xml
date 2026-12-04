@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+             android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/NUorderingsystem"
+        android:layout_width="413dp"
+        android:layout_height="78dp"
+        android:background="#5364BD"
+        android:backgroundTint="#5364BD"
+        android:gravity="center"
+        android:text="NU Ordering System"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/welcomestudent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/welcomestudent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="105dp"
+        android:layout_marginTop="19dp"
+        android:layout_marginEnd="106dp"
+        android:layout_marginBottom="14dp"
+        android:text="Welcome, student!"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/choosedrink"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/NUorderingsystem" />
+
+    <TextView
+        android:id="@+id/choosedrink"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="150dp"
+        android:layout_marginEnd="151dp"
+        android:layout_marginBottom="27dp"
+        android:text="Choose your drink"
+        android:textStyle="italic"
+        app:layout_constraintBottom_toTopOf="@+id/cokelogo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/welcomestudent" />
+
+    <ImageView
+        android:id="@+id/cokelogo"
+        android:layout_width="142dp"
+        android:layout_height="145dp"
+        android:layout_marginStart="41dp"
+        android:layout_marginEnd="44dp"
+        android:layout_marginBottom="5dp"
+        android:background="#B6CBE6"
+        app:layout_constraintBottom_toTopOf="@+id/cokebttn"
+        app:layout_constraintEnd_toStartOf="@+id/royallogo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/choosedrink"
+        app:srcCompat="@drawable/cokelogo" />
+
+    <ImageView
+        android:id="@+id/royallogo"
+        android:layout_width="142dp"
+        android:layout_height="145dp"
+        android:layout_marginTop="27dp"
+        android:layout_marginEnd="42dp"
+        android:layout_marginBottom="5dp"
+        android:background="#B6CBE6"
+        app:layout_constraintBottom_toTopOf="@+id/royalbttn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/cokelogo"
+        app:layout_constraintTop_toBottomOf="@+id/choosedrink"
+        app:srcCompat="@drawable/royallogo" />
+
+    <ImageView
+        android:id="@+id/spritelogo"
+        android:layout_width="143dp"
+        android:layout_height="146dp"
+        android:layout_marginStart="41dp"
+        android:layout_marginEnd="44dp"
+        android:layout_marginBottom="7dp"
+        android:background="#B6CBE6"
+        app:layout_constraintBottom_toTopOf="@+id/spritebttn"
+        app:layout_constraintEnd_toStartOf="@+id/pepsilogo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cokebttn"
+        app:srcCompat="@drawable/spritelogo" />
+
+    <Button
+        android:id="@+id/cokebttn"
+        android:layout_width="141dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="41dp"
+        android:layout_marginEnd="45dp"
+        android:layout_marginBottom="17dp"
+        android:backgroundTint="#5364BD"
+        android:text="Coke -  ₱25"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/spritelogo"
+        app:layout_constraintEnd_toStartOf="@+id/royalbttn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cokelogo" />
+
+
+    <Button
+        android:id="@+id/spritebttn"
+        android:layout_width="143dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="41dp"
+        android:layout_marginEnd="44dp"
+        android:layout_marginBottom="23dp"
+        android:backgroundTint="#5364BD"
+        android:text="Sprite - ₱25"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/vieworderbttn"
+        app:layout_constraintEnd_toStartOf="@+id/pepsibttn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/spritelogo" />
+
+
+    <Button
+        android:id="@+id/pepsibttn"
+        android:layout_width="143dp"
+        android:layout_height="50dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginBottom="22dp"
+        android:backgroundTint="#5364BD"
+        android:text="Pepsi -  ₱25"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/vieworderbttn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/spritebttn"
+        app:layout_constraintTop_toBottomOf="@+id/pepsilogo" />
+
+    <Button
+        android:id="@+id/royalbttn"
+        android:layout_width="141dp"
+        android:layout_height="52dp"
+        android:layout_marginEnd="43dp"
+        android:layout_marginBottom="17dp"
+        android:backgroundTint="#5364BD"
+        android:text="Royal -  ₱25"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/pepsilogo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/cokebttn"
+        app:layout_constraintTop_toBottomOf="@+id/royallogo" />
+
+    <ImageView
+        android:id="@+id/pepsilogo"
+        android:layout_width="141dp"
+        android:layout_height="147dp"
+        android:layout_marginEnd="42dp"
+        android:layout_marginBottom="6dp"
+        android:background="#B6CBE6"
+        app:layout_constraintBottom_toTopOf="@+id/pepsibttn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/spritelogo"
+        app:layout_constraintTop_toBottomOf="@+id/royalbttn"
+        app:srcCompat="@drawable/pepsilogo" />
+
+    <Button
+        android:id="@+id/vieworderbttn"
+        android:layout_width="330dp"
+        android:layout_height="62dp"
+        android:layout_marginStart="41dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginBottom="35dp"
+        android:backgroundTint="#5364BD"
+        android:text="VIEW ORDER"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/pepsibttn" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
